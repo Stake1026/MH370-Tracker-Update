@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stake1026.github.io/MH370-Tracker-Update/sitemap.xml
