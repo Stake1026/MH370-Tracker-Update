@@ -1,18 +1,22 @@
 name: Publish tracker
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ['Update news']
+    workflows: ["Update news"]
     types: [completed]
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: pages
   cancel-in-progress: false
+
 jobs:
   deploy:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
@@ -20,13 +24,24 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           ref: main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
-      - uses: actions/deploy-pages@v4
+          name: github-pages
+          path: "."
+
+      - name: Deploy website
         id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
