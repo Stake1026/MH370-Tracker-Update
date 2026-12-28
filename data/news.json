@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:58:52.625716+00:00",
+  "updated": "2026-12-28T18:55:06.639431+00:00",
   "items": [
     {
       "id": "5cf251700c071060c19ae18ad0baea547937797c5dea564866295b074fcd92c0",
@@ -16,10 +16,10 @@
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "cefabff844450e59f6e59c63849cae3ef06acee9e0fdbd2a47c5a82a2b2cce1d",
-      "title": "Search for missing Malaysia Airlines Flight MH370 resumes - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2dIY0tvb2VMRHREczZzNTVsUHgyS2dPT0taSVBKTmZlNlVJeTZ2NzRJU1IzV0hteWwwRVhveXNNbThVbjJ4ZFZ3QmExaFlyV1R2bzdzS0ZjRHN6aGNCb1pUNWlHcGtKVlNkVm90YlVOcng3WjBJMDF6Vy1RZGttdGpPWV82c2NTT0FSd2J6QzJ0c19OaGNZUDUyTXNrWjTSAaQBQVVfeXFMUHFiV05qWUlJTV91Yk93NkFyOTM0a0NDLUR4bkdZTWRxMzRiUGlwcmFJZk1SeTNsWXdrSk43Vmt6elF6bm96dF9ZeGg1ZUxBYUtCUWxRdkZkN3lwVlVKeGsyMXpsamFGNDV2dmZMc3o1dnJtMTBiSENBanlTV2pxRjVSclRaU0k0d0FaMGR0ZEZEazU3Mm1xQ1JsVm9yUlM2ZWZDTzQ?oc=5",
-      "source": "Al Jazeera",
+      "id": "8a5cef1e61b52364a62da19996a333a7e4b11350c640d9ccb1ff844f2525a2e9",
+      "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5",
+      "source": "CBS News",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
@@ -44,10 +44,17 @@
       "date": "Sat, 05 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "8a5cef1e61b52364a62da19996a333a7e4b11350c640d9ccb1ff844f2525a2e9",
-      "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5",
-      "source": "CBS News",
+      "id": "fc11d26bcb598f2d00e530693085815b1b36e509da243358120e48aee20a28fb",
+      "title": "Why hunt for missing flight MH370 suddenly started again — 12 years after plane mysteriously vanished - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeTlZWGtPZHhmeUZpVzh3RnRyZndad1NZTkJ5MVVTUjhzLUhJWnBJc184SDYzLXJfdWhLNzJIb1lFeXZab2JOYkJGRk5jN0hKSDIwZzZ6RlRJdTZ5d3YxUGJKMmswandhcjFFLXdlNUVSRC1OU3NRZ0lvN0JaZnR6RWJRVC1ONDkzMTFPZGgyckRZdDUyaTNvZDBjOGEtMVhwOWJ3SnRoNmFJcWl2bEFLSHREMDQxU1FHZFEwQUswenJWTmQ3R1lZVkNsVDY0NVJPQ0lrdE9BeXY?oc=5",
+      "source": "New York Post",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "cefabff844450e59f6e59c63849cae3ef06acee9e0fdbd2a47c5a82a2b2cce1d",
+      "title": "Search for missing Malaysia Airlines Flight MH370 resumes - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2dIY0tvb2VMRHREczZzNTVsUHgyS2dPT0taSVBKTmZlNlVJeTZ2NzRJU1IzV0hteWwwRVhveXNNbThVbjJ4ZFZ3QmExaFlyV1R2bzdzS0ZjRHN6aGNCb1pUNWlHcGtKVlNkVm90YlVOcng3WjBJMDF6Vy1RZGttdGpPWV82c2NTT0FSd2J6QzJ0c19OaGNZUDUyTXNrWjTSAaQBQVVfeXFMUHFiV05qWUlJTV91Yk93NkFyOTM0a0NDLUR4bkdZTWRxMzRiUGlwcmFJZk1SeTNsWXdrSk43Vmt6elF6bm96dF9ZeGg1ZUxBYUtCUWxRdkZkN3lwVlVKeGsyMXpsamFGNDV2dmZMc3o1dnJtMTBiSENBanlTV2pxRjVSclRaU0k0d0FaMGR0ZEZEazU3Mm1xQ1JsVm9yUlM2ZWZDTzQ?oc=5",
+      "source": "Al Jazeera",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
@@ -56,13 +63,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3lVbHBFTERjZTdaTWd2SUpTZ3BKcHVjbFVadmNkX083anhTUW5tci0zWHdZb1AxRUhGZjVmV3FXRklwNFRSVWU4aTZPZDZWOVlUSUxRTno5dnRwcC1Ma2lzbi1maDJGc3FIQUpXUk1Vd2x4dzFfMHA2amRSZTB3V0NIVFRpYWo1ZG10Qjc2aGp2NDR5TUVjemtiVQ?oc=5",
       "source": "Reuters",
       "date": "Sun, 06 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "fc11d26bcb598f2d00e530693085815b1b36e509da243358120e48aee20a28fb",
-      "title": "Why hunt for missing flight MH370 suddenly started again — 12 years after plane mysteriously vanished - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeTlZWGtPZHhmeUZpVzh3RnRyZndad1NZTkJ5MVVTUjhzLUhJWnBJc184SDYzLXJfdWhLNzJIb1lFeXZab2JOYkJGRk5jN0hKSDIwZzZ6RlRJdTZ5d3YxUGJKMmswandhcjFFLXdlNUVSRC1OU3NRZ0lvN0JaZnR6RWJRVC1ONDkzMTFPZGgyckRZdDUyaTNvZDBjOGEtMVhwOWJ3SnRoNmFJcWl2bEFLSHREMDQxU1FHZFEwQUswenJWTmQ3R1lZVkNsVDY0NVJPQ0lrdE9BeXY?oc=5",
-      "source": "New York Post",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
       "id": "697a6e7bd9d7e54d33e2d08e653377204025a7713fae5693b7b5e6353f23b413",
@@ -105,6 +105,13 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0NpbGJ1WmhHU1RyM2FuM3BDbU93V20zX0VxbW5TTU84eEdPN0xzZ0lVQzZUeUVvc1RBa29wZ2kyY1NXNTJOclllNl9LRFBTbmVOcHdCVGpZQUpGckNKQjVmc0R0NjRlQ3AyTW80YW9zZjc1SU8zS3k1YnVYZkpfM3dFMjR5Tm4wellTY01aZXBZdDAyZHR1dGU3aFlJQ3h5LWduRtIBqgFBVV95cUxPNy16TWp0eEZQMlJpTFBSTWpua21SeVZDZS1aODZLRUdGVjRvX0VLUnpIaDJNdG9rWC1EZFVjNUpBMld1R1dXYVZGS2x0LTk4Yl9sb050azg5UXEycEtnX0NMX2d2SGI2eWNmQnVPYmhZLVhjanNyb0hkZzM1VGlLOWRLeGtGM2t2V1VhanppSzNtSHMyNkhmd3VTdS0tOEVaSGxkc01lbllqdw?oc=5",
       "source": "AeroTime",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "21b2464b6e763e26a92c6a9e78cf79f4421da9e0459fc07214028b328a0f08e6",
+      "title": "Search for Malaysia Airlines Flight MH370 Resumes 12 Years After Disappearance - Politics Today",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1ZXNW5LOEVWOGE0MGZad3JRaFo2NURlbll1TDE1eHI2MVBzNHpFYXFSb1IxcUE5MEtTWFhPQWp6SGtWeXRUQy12YUVyZFFaYVFxQlRobVBwYW4zMkdnLW9MNXlzTDRqczRDYldHeWxXai1HSDE0SEFuZ0o4cmZ0S3NFZTZKQzlLMzJ3aFUxUm5oajd5bXhndWJXMEdUNElGNkNzcmVYdUU0Qjhu?oc=5",
+      "source": "Politics Today",
+      "date": "Tue, 08 Dec 2026 09:17:22 GMT"
     },
     {
       "id": "203dfce3ca9492458caeb772e96c34647b81d52f52f1339f1c752ea83b1c0621",
@@ -191,17 +198,24 @@
       "date": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "c92785e4a4cd298f4ae60ccbb97508b47939e9d1ba8dc0c7acb30218d55f9769",
-      "title": "Is It Time To Wind Up the Search For Flight MH370? - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0R0MWtVOTNyVVRJd0VuSHZ2ckFjdHc4X25IZTdBWkxBLWtRLTdSWE92cFZTWkowcDdnMmQtakdtSURpbEFWbElZYmhrXzhWNzZsbUxJQ0U3bzFKRmNWWGxzYkVmaS16ZEJULV9Wc2ZqaTMwU1MxcXR1NHh4UHpsUi12RHZseDhJYUE?oc=5",
-      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
-    },
-    {
       "id": "ce9d499ebe236ee40aa3e961709cbe1abc185a0ab112e619a1e8c790d0021aea",
       "title": "A deep-sea vessel is searching for the missing MH370 plane again - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFh4THlRNWtUeFN1UXh6M1NscmhRUVVvRTQwN3FIYzFNb2V6RHlDUTVaM3ZOcWh2RzNZLWotTXZrR2hlamNwOGxZYzVQQUN2c2dJNXlJSVVFQ00zZzF1ejlTWEF0R3FoOHdnSUlzTEM3cTU4Sy1oMTZaaXJxX2Y2Q0ZlV1BEcWpqWmZoM2ZQeGRfNHFyc3JMNnFVQkk3OWJ0blpKdm5KR21yMjgz?oc=5",
       "source": "The Washington Post",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "61e8ad76c1ca6b06b1ed7e3d6259590713095efb782408004911a1b32dd83e18",
+      "title": "A New Clue From the Night MH370 Vanished May Radically Change the Search for the Missing Plane - Popular Mechanics",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclRTUGNZUDBTVjJtdWxmOHJneWxxemduYWgxV0ZoRGZSZDFQYlpJRGs1aE1sZHVvQWtnWER1U2gtclpFS1FOeGhXQmNPN1BzRkdtZGtXRS0yQ1MtUFVIamtVTGo5a0JGSUlyOFBiT2VFN2FITlk2TnVZNUFjMFE0enN5ZmZxX3lNdm0wbnBCa1hDWGVGVjJNQkFXUQ?oc=5",
+      "source": "Popular Mechanics",
+      "date": "Thu, 16 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "id": "c92785e4a4cd298f4ae60ccbb97508b47939e9d1ba8dc0c7acb30218d55f9769",
+      "title": "Is It Time To Wind Up the Search For Flight MH370? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0R0MWtVOTNyVVRJd0VuSHZ2ckFjdHc4X25IZTdBWkxBLWtRLTdSWE92cFZTWkowcDdnMmQtakdtSURpbEFWbElZYmhrXzhWNzZsbUxJQ0U3bzFKRmNWWGxzYkVmaS16ZEJULV9Wc2ZqaTMwU1MxcXR1NHh4UHpsUi12RHZseDhJYUE?oc=5",
+      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
@@ -219,11 +233,18 @@
       "date": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "61e8ad76c1ca6b06b1ed7e3d6259590713095efb782408004911a1b32dd83e18",
-      "title": "A New Clue From the Night MH370 Vanished May Radically Change the Search for the Missing Plane - Popular Mechanics",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclRTUGNZUDBTVjJtdWxmOHJneWxxemduYWgxV0ZoRGZSZDFQYlpJRGs1aE1sZHVvQWtnWER1U2gtclpFS1FOeGhXQmNPN1BzRkdtZGtXRS0yQ1MtUFVIamtVTGo5a0JGSUlyOFBiT2VFN2FITlk2TnVZNUFjMFE0enN5ZmZxX3lNdm0wbnBCa1hDWGVGVjJNQkFXUQ?oc=5",
-      "source": "Popular Mechanics",
-      "date": "Thu, 16 Jul 2026 07:00:00 GMT"
+      "id": "3a0e83808739622b1904e71038041220126960804a23ad310304df0ed741134e",
+      "title": "MH370 Is Being Searched Again After 12 Years. This Time, Malaysia Has 60 More Days to Find It. - Vocal",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1BlRXFaU09XdVJmU3ZmVm42RW5yRGZvcllGMXVQWWpXdUpMa1FtQndoeC1TTG1vVkV3cVhaTGMwYWNoQ3lJOUVPdEdtemFKcFhCamJXZl9NcTIwM0VYWTdFRVFKOWlsZ2xOeHlsYUU3aHpObGpNRnhlVHJ0bEJnaHNyNVNyNnRVcHlIaWRhaF9XRDFwb1hlTHVka2U2Z3NJQkY5eVN2b0QtVXBXa2FpNXg2Z0tCbnVuRDQ4?oc=5",
+      "source": "Vocal",
+      "date": "Tue, 08 Dec 2026 12:10:18 GMT"
+    },
+    {
+      "id": "f34f6bd6c2013ed92a9bf326c514ef7a9c6b86d2e046138f35d138b6c5c05979",
+      "title": "Airborne 12.10.26: MH370 Search Resumes, 210 C919 Jets Sold, OSH27 TKTS - Aero-News Network",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeHNhSEY5U29VeHJOTGNhd09nd1dKb3pjTEtuOEpuTzlXVlJfZXQzWFJyZHJEU19tb3daajdPU1dRbjFIcTBfQ2J5ZDQ3WC1VNVpPTGo4akJXcVFiVlVMWThjeVFrVktZdkdZTHJxUkYxTDdSVUliajE2a1FwaTdDeEx4LVhFZ2Npb042MWZTM1dlbjhsM3pB?oc=5",
+      "source": "Aero-News Network",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
       "id": "f9a1df7f3e66c0300c23ba76dcd41725f1f22acdefbe6d7f6a05183552a9d54a",
@@ -233,13 +254,6 @@
       "date": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "429964218951aa9658f9591e2d0db0c31f6d3167334b8f10789d2bccd34a7836",
-      "title": "Missing Malaysia Airlines Flight MH370 update as expert shares bombshell new theory - Daily Express",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVE4yRkJRU3lvUkQtQlZuc3NkeVd3Qjd2dlZKWjFRQS1VN2FoZTlzTnhpS0dkUmdYRUZpZHFMQ01zSW53d2dqNGpIemJWWFJiUFJfNTRuSzlBaGp0eUQ3eFppZ0phb3FWZERxVjBzTER3b3JrVnVwSTZoTm1tRjQ1VGY0R20xRGZHNlNnZTQxMDdlc3BY0gGaAUFVX3lxTE1tbHc4QjNmenJtbWVhd0dFMEUycW1ENjJ0eTdxZUk5NUh4TFpuVVdCZlJiWW1tS0dKNVVqY0ZUWHdmakxsNEhfU0dqZTNIVWhzeXp0Q19Tc05idkFiX2FxZWh5cURxWk5pUDZWeVFWU1JwbkhDX1FqSEpaRFNjcUdWQk9DNHFaNy03eWlQWXlYOGVKdjBTSkF2UFE?oc=5",
-      "source": "Daily Express",
-      "date": "Wed, 23 Dec 2026 15:18:00 GMT"
-    },
-    {
       "id": "bb2544cf8b237bbb05e559920c825630d318a823b23603a9277cc348b13ca325",
       "title": "It Found Shackleton’s Lost Ship. Now It’s Hunting for Flight MH370. - WSJ",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFVqcmV1NmVYNzV6QWstTlRYUTdKa2VOMXBjaVU0Y25fVTV6a2w0U3BIR0ZVUVRXVUdXRzFCYXB1R2hsbk43TDhBYjVqcjdVREZVY1Ixc2NqVktZZ2xtMWRtYnU3V2hnUEc0QjEtZmFnNXhlNDdibk1FMmk4VkxOZS1wSVNXVHJDRE10eDkwQWtQMnZLc2tuLW9RV05YNThwV1FKak5B?oc=5",
@@ -247,18 +261,11 @@
       "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "f34f6bd6c2013ed92a9bf326c514ef7a9c6b86d2e046138f35d138b6c5c05979",
-      "title": "Airborne 12.10.26: MH370 Search Resumes, 210 C919 Jets Sold, OSH27 TKTS - Aero-News Network",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHRZYWthXzlYYjNiay1hUEMxYmNRSk9wMGdqbTAyWEpWbGNQYUhSUWxOeEZyR1NhYUJPR0FTS1NHZVYxb0twT0xXaU94Vk80RGp5QzlPb0o0NXViMzA2ZGM0aVZiUXpobkJEdG5aRzdOcS1saFNuZndGeDF5S21WOGFHTHVaeVBhNUZlT3N5Q2RoM3RhbUJF?oc=5",
-      "source": "Aero-News Network",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "3a0e83808739622b1904e71038041220126960804a23ad310304df0ed741134e",
-      "title": "MH370 Is Being Searched Again After 12 Years. This Time, Malaysia Has 60 More Days to Find It. - Vocal",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1BlRXFaU09XdVJmU3ZmVm42RW5yRGZvcllGMXVQWWpXdUpMa1FtQndoeC1TTG1vVkV3cVhaTGMwYWNoQ3lJOUVPdEdtemFKcFhCamJXZl9NcTIwM0VYWTdFRVFKOWlsZ2xOeHlsYUU3aHpObGpNRnhlVHJ0bEJnaHNyNVNyNnRVcHlIaWRhaF9XRDFwb1hlTHVka2U2Z3NJQkY5eVN2b0QtVXBXa2FpNXg2Z0tCbnVuRDQ4?oc=5",
-      "source": "Vocal",
-      "date": "Tue, 08 Dec 2026 12:10:18 GMT"
+      "id": "429964218951aa9658f9591e2d0db0c31f6d3167334b8f10789d2bccd34a7836",
+      "title": "Missing Malaysia Airlines Flight MH370 update as expert shares bombshell new theory - Daily Express",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVE4yRkJRU3lvUkQtQlZuc3NkeVd3Qjd2dlZKWjFRQS1VN2FoZTlzTnhpS0dkUmdYRUZpZHFMQ01zSW53d2dqNGpIemJWWFJiUFJfNTRuSzlBaGp0eUQ3eFppZ0phb3FWZERxVjBzTER3b3JrVnVwSTZoTm1tRjQ1VGY0R20xRGZHNlNnZTQxMDdlc3BY0gGaAUFVX3lxTE1tbHc4QjNmenJtbWVhd0dFMEUycW1ENjJ0eTdxZUk5NUh4TFpuVVdCZlJiWW1tS0dKNVVqY0ZUWHdmakxsNEhfU0dqZTNIVWhzeXp0Q19Tc05idkFiX2FxZWh5cURxWk5pUDZWeVFWU1JwbkhDX1FqSEpaRFNjcUdWQk9DNHFaNy03eWlQWXlYOGVKdjBTSkF2UFE?oc=5",
+      "source": "Daily Express",
+      "date": "Wed, 23 Dec 2026 15:18:00 GMT"
     },
     {
       "id": "4d8eeb3f1ab7707970b35f3f44bac64def7645beb4349d0cb60bc36363407a49",
@@ -282,13 +289,6 @@
       "date": "Mon, 07 Dec 2026 07:08:37 GMT"
     },
     {
-      "id": "23c216de6af634d8550111fc1b4920e5fb78a92a95142c5fa252ee0939655766",
-      "title": "Malaysia confirms new search for missing flight MH370 underway - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUJMMUNETzFxY0hYb09sQW9GQjU3QXNTb2dFWklCbFJoMVl6dElpLUI2dVRSNTFCY3hnQTYzaHdSd1JsYVIwaGtWaWxTcUhLUGEtc0pXcXpBcU1aa1J6WFVRcTBfNjZvMk9ZQkttNmJqUVZpbHRGVVc5SkQ2alFDbWViQUlxRl94SUNjbjd4cEF2Yk9WME1XWEctRnhzOXBOeFRXT1ZRR0pHSVFjeDFMemY4ZC1pSTg5TVR6b3Z3OWh4dGotN0dDT3ljQnh4QTk2cXc?oc=5",
-      "source": "Le Monde.fr",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
-    },
-    {
       "id": "656234809884e4aea38812e9db56e8ebdb11cafd7f544c1c60e485355798df62",
       "title": "Huge MH370 update stuns aviation world - News.com.au",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd0VIa3ZLX1hDeWY3d2F2Zi1sRHl3Zll4ZFBZUWhNTkw4M0NFYm5YTjJldzBGRWhucGNvOTBpcVVXQW5lZTY5cTNQVjdVVzRESVhjcm5pOVpKajdYWlVNR2hlZTVTdklwR1Brd0lKU1kya2tLSU9tSkk5U1hMaERtdXZraC1SWU15X05DcEZXR3NXVFYtN1hKVTZqS1JtN01BVlE2eXd1QjhIa09LaWduS0FwUDV2RHdiNVUtemxXOHdKbjNLOWYzNEZzcHZ1dEpHNGlLTy0wT2hQT0FQV3JaWtIB5gFBVV95cUxQUm5TdjYxdEc4cy1uZmhkVkd6eXpUdTZ2V3pLakZjZ1ppUnRra2RfMU1oMmVTN3JvNjVqWTU4RnRMdTh4UzROdVVnT2VGakJlNFNKcXRmLUtEZmdfTTV3QnF1bW5MT21FX2dYbXpPcXlBZ01SUENnMkdCajAzV05zLUtJRkptN1VuTU1EMFh1OVByVVU3NUFiRF9BOXRPNE5ZV3E1bGQ3NURWX1pPekZqaWRGdzRBQ0ItZkMwUl9YUVVLMnNSamJHUTRXZkRvTU13Vm1zRjBlN0xNQ2FmblhiRDlUZmJYdw?oc=5",
@@ -296,10 +296,10 @@
       "date": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "2047346552dd429707c8627829f6cb3380ce0e8649cf9778b6bd21a9b83fc1fa",
-      "title": "The hunt for MH370 is back on, 12 years after the jet vanished with 239 aboard - Cleveland.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVVWaG9HU0RmU3JqV3FWNW9iOEIxaV8zM3ZEVERSR2dITjQ0YnVVZDZpaVhUOXFmVHM3Z1k0SkNkS1Z0ajh1MTl0dTY1aWtUbVZoMzVqMmctSHBPZ3FSOW90Z0ZnYjNVbjVPbEFEM0cwMWlsTDAtNGJCSG5NYnVGcW9jVDdvd19HLTV6c3RocS1Ta3k3ZUc1allpQ29QdEtFMzZWLXZid2htQS1yMTM0V3d5LXpOOTRJME8zZzB30gHSAUFVX3lxTE1pTHpKdWpBVUdOQ0ZzSDhLT1BCTW04eUlHSThzbFR5MzE0OVNRUkx1bUFXREk3eVFLSU1qcVBBWWdyMXQ5R2s0Zmp4UHVMODdfcEExZGVwQ1dnTTdzNmtPc3Y5NUJ0cGZFVjNDcjFJdzJzMGJwS1JVSTBCMkRMOEFiQ18wZVZYVGVacDFMcHN4V3QzNVFqUmUzWmlBNUdoX2FUMlJUYmp0X2lSY1N0M1prekNvUnVlUGM1c0gtSnQtVHhEa18xc2VzQXBHVzJjSmRWdw?oc=5",
-      "source": "Cleveland.com",
+      "id": "23c216de6af634d8550111fc1b4920e5fb78a92a95142c5fa252ee0939655766",
+      "title": "Malaysia confirms new search for missing flight MH370 underway - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUJMMUNETzFxY0hYb09sQW9GQjU3QXNTb2dFWklCbFJoMVl6dElpLUI2dVRSNTFCY3hnQTYzaHdSd1JsYVIwaGtWaWxTcUhLUGEtc0pXcXpBcU1aa1J6WFVRcTBfNjZvMk9ZQkttNmJqUVZpbHRGVVc5SkQ2alFDbWViQUlxRl94SUNjbjd4cEF2Yk9WME1XWEctRnhzOXBOeFRXT1ZRR0pHSVFjeDFMemY4ZC1pSTg5TVR6b3Z3OWh4dGotN0dDT3ljQnh4QTk2cXc?oc=5",
+      "source": "Le Monde.fr",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
@@ -317,18 +317,18 @@
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
+      "id": "2047346552dd429707c8627829f6cb3380ce0e8649cf9778b6bd21a9b83fc1fa",
+      "title": "The hunt for MH370 is back on, 12 years after the jet vanished with 239 aboard - Cleveland.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVVWaG9HU0RmU3JqV3FWNW9iOEIxaV8zM3ZEVERSR2dITjQ0YnVVZDZpaVhUOXFmVHM3Z1k0SkNkS1Z0ajh1MTl0dTY1aWtUbVZoMzVqMmctSHBPZ3FSOW90Z0ZnYjNVbjVPbEFEM0cwMWlsTDAtNGJCSG5NYnVGcW9jVDdvd19HLTV6c3RocS1Ta3k3ZUc1allpQ29QdEtFMzZWLXZid2htQS1yMTM0V3d5LXpOOTRJME8zZzB30gHSAUFVX3lxTE1pTHpKdWpBVUdOQ0ZzSDhLT1BCTW04eUlHSThzbFR5MzE0OVNRUkx1bUFXREk3eVFLSU1qcVBBWWdyMXQ5R2s0Zmp4UHVMODdfcEExZGVwQ1dnTTdzNmtPc3Y5NUJ0cGZFVjNDcjFJdzJzMGJwS1JVSTBCMkRMOEFiQ18wZVZYVGVacDFMcHN4V3QzNVFqUmUzWmlBNUdoX2FUMlJUYmp0X2lSY1N0M1prekNvUnVlUGM1c0gtSnQtVHhEa18xc2VzQXBHVzJjSmRWdw?oc=5",
+      "source": "Cleveland.com",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
       "id": "3e04959c76cc18604498a4949ea382cd8638919f51f8cc9bff1f7d2660c52c06",
       "title": "Search for missing MH370 plane resumes - Yahoo",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNjJYa3dlX2t5UjF4X04zRW1XWXpILTA3RDNXTnNuZ18yQWd4QnF5YV9RVUtiSVllSk9TTHBFNmlMRWhpYTBlNUp6RVQyR0dtWndITkNWQmI5QUFUVVJ0THJGcmNjTUFZSU1yMXdIb0ZEcmNEOVhDRUZJekRfRGIzUDBhbjRPWXNFWkFvU1E1Rk5qX1lvVlE?oc=5",
       "source": "Yahoo",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "a2013029900cf1287885665d85f2881c46c8c057d829b7d3a68410abaa82b1a2",
-      "title": "12 yrs on, still no trace of MH370: Will new search finally uncover what happened? - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUU50OWtqVmNYeE55WWdXSEhRSjFCWG1UbkczTnBQWV8za3E1TnRvbHZ5YWROOTNDWmd3ZXpvdzYwYmJYMG1GWE5sVGtDRGlNR3I5ZEk4NkttRmVRb3FuMXlhZFM0eGhzdEF1X0Z3ZGFVR085Vi1YazFUSUxGcHJXMEk2cllET1dWb1k4ZVVYS1NuWkVJdlV0SkQyV0dZZDUzcUtQUXlKQURjOEl6aTlqc0lqWVJaV0tsaTduaGVoaWE3U19VTXhoU2NEWjBXMDhfSzZwUmZNM0pCbTZzcHZIaWtEY1ZjTFF4dno4?oc=5",
-      "source": "The Times of India",
-      "date": "Tue, 22 Dec 2026 03:45:00 GMT"
     },
     {
       "id": "4db7e978726ff0389cc04249b7ebdfa4a726ca4a48d56bdd875513715cea4cc9",
@@ -352,20 +352,6 @@
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "40ff4f775ee3cac73bf9ae94d5780319a4c10f25a45ed66576162fbe58afa4bf",
-      "title": "Search for Malaysia's missing MH370 plane resumes - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFRmUm1XWWFfWlFxV1E4UXNlR00yR3pMYW5aYUJWUGVaSXdYVVBPTTVMdUV6SWgxY3F3WEZFblNJRjNmekRXNXp2Wm9UdThvLUNTd2tLWUwyY05SNjdBM25sUkQzbDhpLVJub19SR2NiMFhFTDF4TTQ3Z2RYQ1B4dllabjhjYXdhV3BZWmhyUjdaZWhOeW1IMEZB?oc=5",
-      "source": "Anadolu Ajansı",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "9878fb7949709970ef68e5663a5ca5da3d6a57618db1eecc5d29d33a56404a4c",
-      "title": "Malaysia resumes search for MH370 airliner missing for 12 years - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNFlrVlMwb1RaWFJ2MjZzQWdDME42dXhJZWo1aWdpRXUxODRiT2RsTHhfdDRiWldDbWtBam1uMThzVE9KalZpbWktY0I3WXpDSVE2cUF5bnp5SDByLWd0T2hVdVZxRlRnYVFkNHozdVRqaVpXZTJ2dElzaUxjUFB2Y0wzM1NJS0dTLWExMHFEUjVSLXZMTTJ1QUhyQ3JiOTdCdlBHbW5aRUtPdzFzWF9ubDNTc2hqTmZ5SWs3alRpQlR0NkxvQnZTVTJVcTZQYl9nWVZNNjVR?oc=5",
-      "source": "Idaho State Journal",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
-    },
-    {
       "id": "ca771cc56226b7b5c398faa7915343d5ffcfcb04fc1b94c5b1af382c75694e3b",
       "title": "What happened to MH370? Five theories examined as new search begins - The Independent",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFVDU1pETnZ6UlVfNGlzeXdXN2swb2l2c09LV2p0dHdhdUw4NUFsbk9ZRlpYeGJDNTdmQ084VWZNOXRoWFRmaFphZnRSS3Fnc3JrbS1kanhFQ1pfLTRlcVlQUC1URFo3cTRqbGtQZURCaWpfMElaRHU3Ny10SEsxZ1NxNVEzWHBQZFVLMzdMR3VTZlVJVmJBVDVUbmwzU0VCa0lrYS1zcGExZw?oc=5",
@@ -380,10 +366,24 @@
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
+      "id": "40ff4f775ee3cac73bf9ae94d5780319a4c10f25a45ed66576162fbe58afa4bf",
+      "title": "Search for Malaysia's missing MH370 plane resumes - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFRmUm1XWWFfWlFxV1E4UXNlR00yR3pMYW5aYUJWUGVaSXdYVVBPTTVMdUV6SWgxY3F3WEZFblNJRjNmekRXNXp2Wm9UdThvLUNTd2tLWUwyY05SNjdBM25sUkQzbDhpLVJub19SR2NiMFhFTDF4TTQ3Z2RYQ1B4dllabjhjYXdhV3BZWmhyUjdaZWhOeW1IMEZB?oc=5",
+      "source": "Anadolu Ajansı",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
       "id": "f5da50ae24c2f5f988a3430444290cfca322c0e3b22d58db6549f2a4d1bc6b4d",
       "title": "Search for missing Malaysia Airlines flight MH370 resumes - ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd3RPLVYyaHRmb0Y3R21RZlNiNk83WkFfUXBuQUtWb2lhc0xkYVhOZmY5VkRaRkZJbkNjMzhWMHJwcm9UaFJTd1N3VXhtWXpWZThkQ3pkVjA2SVBHalRnajJVNF9pWldWMFBOeHE4bG1WZGFqcXh3Y1dLLXFteWtPZnhGREpVellCOV8xaUJSU2dOSW5uMHpFWGxnTU9pcnhIa2c?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "6b1cd0f968f787f953dabce7b59aca16a8b3fbfe94babd761ba9349ea08d7ca0",
+      "title": "Search Resumes For Missing MH370 Plane In Indian Ocean - Yahoo News New Zealand",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFlsQ0M3RWN0a3ZPR1E5UUtMY1V6NjYydlQ1WXZEZk9zSUFld0Z5WEJsOFNPZ3FveTJTMGJJREl3WjU2Z1BFMHZTUGRMUXMxN0hBaUhHN1h4Y2tqUi1fMHJWUDZSdW5kTzliYWlublcyai02TDVlWTFRVDR4V2ZhWg?oc=5",
+      "source": "Yahoo News New Zealand",
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
@@ -394,25 +394,25 @@
       "date": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "dbb98e6d6f1bfefb61e7ffcdf3fa27fae6e3d13fc1276d4ac04808f4d4e13f54",
-      "title": "Video Renewed search for Malaysian Airlines Flight MH370 - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kVUU2M2xLdENKVmYyelJOVGlxZFlpMmxXSzI1MjZGX2NLb21LNl90SXpucWZ5S0VlZTN3MTBUZTk3LVpvYmF5OVE2NDQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Mon, 07 Dec 2026 15:01:06 GMT"
-    },
-    {
-      "id": "2ab76eccd99c6fd6d52b8579a2a5c66af26f8fb21989fe64f0c8fa28b8f49dd4",
-      "title": "Chilling last five words from MH370 - as major search resumes for lost airliner - The Mirror",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUV92dWtDSHJIeU5HT1pFaUpNSDFWd1lSc2F0dmNrZDZ3NXJfWUNYYS1Rc2dyNktFQmd1UWM5Q3RsTW1MSmJpalRjeTZmMnJqb1NONW5waW5FTzMyanQ4cHVsQVprVVgxN2NuR2FNU1hLYXRFVlFJUWZxOW9zVWxlWVRncTlXR3fSAYwBQVVfeXFMUC1CSEdNOW5qcHRYbTJ0NHktRXJnTFpfQVlYNTg2VG9fVmc5Ml81ZmZhRFgwQXBZX25xelh4NXNrUFNrR0swNF9XWlVGM29QZmVsOUxyeWJPcmZwMExkU3lnbzNlQnAzeXhjT2k3OFh2VWVhRmtWdDFWdG9keHZ0Y0pOMjVSN0R3N2FIcUg?oc=5",
-      "source": "The Mirror",
-      "date": "Sun, 13 Dec 2026 08:00:00 GMT"
-    },
-    {
       "id": "c0164a8d4f50b17e0b80f4d648726dcc8e058aa5e8d66fe48deca4f2d1fbf18e",
       "title": "MH370: What Is Actually Known, Twelve Years On - MiGFlug",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3ZsX3RwUGJXSnFBRG4zN292NUV3aGYtbV9QdnBLRmd2SWNON0dDVFB3RTBDb2N4U29MdnFtUERlNjBNNzFTdTZKcGlrVnNFc0NaQmFuQTdjaXJTVDhFUVk4U1ZqMkhEaXh0M1IzOC04WHk3VlpaMEhFbDN1WFJaZlgzSFF4UQ?oc=5",
       "source": "MiGFlug",
       "date": "Wed, 26 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "id": "95176e13d22431bcc889c3e93a79f0006c31070a80f98aef495b31cadca0f7f1",
+      "title": "Malaysia extends search for missing flight MH370 by one year - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmNqMmplSzhkN0dIUkR0ek5ubl9iVDB4VVd5enoxUGNIU2t2SU9Cc3R4WVVKVEVGRGtyWUZNZmFBbktTYzJnbGtEUDJtb2NCeEN4c2V1blZVR295YkVGaTV0MEk2ZzRjTUhJdThHZXUxaUpQSGxnM3pmeWpOUndBZWNOdHc4ZlNKQ0hHNHlZS3laTHF2S01LZFhYazBwZXhCaURnZU93SQ?oc=5",
+      "source": "Reuters",
+      "date": "Mon, 29 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "id": "dbb98e6d6f1bfefb61e7ffcdf3fa27fae6e3d13fc1276d4ac04808f4d4e13f54",
+      "title": "Video Renewed search for Malaysian Airlines Flight MH370 - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kVUU2M2xLdENKVmYyelJOVGlxZFlpMmxXSzI1MjZGX2NLb21LNl90SXpucWZ5S0VlZTN3MTBUZTk3LVpvYmF5OVE2NDQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "Mon, 07 Dec 2026 15:01:06 GMT"
     },
     {
       "id": "86f9255e3bb8409b91d19a7bc5b1caaf7b74f9dcdccdfd0bf8b3acf5e0e173ce",
